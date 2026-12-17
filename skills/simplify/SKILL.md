@@ -1,10 +1,6 @@
 ---
 name: simplify
 description: Simplify a working code change without changing behavior. Use when asked to clean up the current diff or when implementation has left duplicated logic, needless nesting or unused abstractions. Best after focused tests pass and before final verification and independent review. Skip trivial changes and read-only reviews.
-license: CC-BY-SA-4.0
-metadata:
-  author: Lukáš Chmelař
-  source: https://github.com/LukasCh/agent-context
 ---
 
 # Simplify a working change
@@ -30,5 +26,3 @@ Compare your edits with the state just before cleanup. Rerun the focused checks,
 If verification fails or becomes unavailable, reverse only your own edits. Never reset, restore or stash the whole file to undo a cleanup. If you cannot safely separate your edits, stop and say so.
 
 Report what became simpler (or why nothing changed), what passed, failed or remains unchecked, and any rollback. Leave the resulting diff for normal final checks and independent review. Do not start another cleanup pass.
-
-[Test-based pruning](https://arxiv.org/abs/2611.34875v1) can remove needed behavior. [Repeated refactoring requests](https://arxiv.org/abs/2610.36346v1) can restart editing after an agent stops. One pass is a practical limit, not a proven optimum.
