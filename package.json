@@ -2,7 +2,7 @@
   "name": "agent-context",
   "version": "0.1.0",
   "private": true,
-  "description": "Pi skills for coding-agent workflows, repository setup, context management and AI code review.",
+  "description": "Portable Agent Skills for repository setup, coding workflows, context management and AI code review.",
   "keywords": [
     "pi-package"
   ],
