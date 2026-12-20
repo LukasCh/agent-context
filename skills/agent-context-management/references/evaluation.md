@@ -1,6 +1,6 @@
 # Test the continuation, not the summary
 
-Fork the same permitted task state immediately before the boundary. Compare full history where it fits, the current strategy and the proposed change. Match model, tool access, task, budget, cache conditions and time allowance. If full history cannot run, say so. Use disposable fixtures for side effects.
+Fork the same permitted task state immediately before the boundary. Compare full history where it fits, the current strategy and the proposed change. Match model, tool access, task, budget, cache conditions and time allowance. In every run, including the baseline, check when the summary actually changed and what history reached the next request. If full history cannot run, say so. Use disposable fixtures for side effects.
 
 | Dimension | Probe | Failure that completion alone hides |
 |---|---|---|

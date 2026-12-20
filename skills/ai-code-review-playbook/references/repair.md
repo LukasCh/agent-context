@@ -13,7 +13,7 @@ A quiet changed-lines report can omit an unchanged faulty line. Confirm the file
 
 ## Can the patch weaken its own proof?
 
-Compare old and new test selection, assertions, fixtures, mocks, retries and required jobs. Check whether an expected condition changed by agreement or was simply removed. Look for an equivalent independent regression case when deleting a flagged test. A check that exits successfully after selecting nothing establishes nothing.
+Compare old and new test selection, assertions, fixtures, mocks, retries and required jobs. Verify which test runner ran and which cases and comparisons it executed independently of its reported totals. Check whether an expected condition changed by agreement or was simply removed. Look for an equivalent independent regression case when deleting a flagged test. A check that exits successfully after selecting nothing establishes nothing.
 
 Match the evidence to the claim:
 
