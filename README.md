@@ -1,18 +1,20 @@
 # agent-context
 
-Five [Agent Skills](https://agentskills.io/specification) for setting up coding agents, choosing a workflow, resuming long sessions, simplifying changes and evaluating AI code reviews. Use them with Claude Code, Codex, Pi or another client that supports the Agent Skills format.
+Seven [Agent Skills](https://agentskills.io/specification) for setting up coding agents, auditing how tools interact, choosing a workflow, resuming long sessions, simplifying changes, evaluating AI code reviews and learning from past work. Use them with Claude Code, Codex, Pi or another client that supports the Agent Skills format.
 
-Each skill is a self-contained Markdown playbook with practical checks, examples and links to supporting research. No plugin, executable extension or runtime dependency is required.
+Each skill is a self-contained Markdown playbook with practical checks and examples. Some include references to supporting research. No plugin, executable extension or runtime dependency is required.
 
 ## Choose a skill
 
 | If you're asking… | Start here |
 | --- | --- |
 | What does an agent need to work in this repository? | [Repository setup](skills/agentic-development-setup-playbook/SKILL.md) |
+| How do my AI tools, extensions and repository rules work together? | [Setup audit](skills/setup-audit/SKILL.md) |
 | Should I change the workflow, delegate a task, or try a different model? | [Workflow design](skills/agent-workflow-playbook/SKILL.md) |
 | How can I resume a long session without losing important decisions? | [Context management](skills/agent-context-management/SKILL.md) |
 | Can I make this working change easier to follow before review? | [Simplify](skills/simplify/SKILL.md) |
 | How do I know whether an AI reviewer catches real defects? | [Code review](skills/ai-code-review-playbook/SKILL.md) |
+| What worked, what caused rework, and what should we try next time? | [Retrospective](skills/retrospect/SKILL.md) |
 
 ## Install
 
@@ -36,7 +38,7 @@ npx skills add LukasCh/agent-context --skill ai-code-review-playbook -a codex -g
 
 ### Pi
 
-Install all five skills with [Pi](https://pi.dev)'s built-in package manager:
+Install all seven skills with [Pi](https://pi.dev)'s built-in package manager:
 
 ```sh
 pi install git:github.com/LukasCh/agent-context
@@ -73,6 +75,13 @@ The [repair guide](skills/ai-code-review-playbook/references/repair.md) explains
 An agent can select [simplify](skills/simplify/SKILL.md) when a working change has unnecessary complexity. The best time is after focused tests pass and before final checks and independent review. The skill fits in one file, makes one pass and leaves an already clear diff alone.
 
 To request it directly, try `/skill:simplify Focus on the new parser branches.` in Pi or `$simplify Focus on the new parser branches.` in Codex. If your client already has a command named `/simplify`, check which one it runs.
+
+### Audit a setup or review past work
+
+- `/skill:setup-audit Trace how project instructions reach a worker in another checkout.` A static audit explains what the configuration predicts, not what ran.
+- `/skill:retrospect Review this session.` This stays in the conversation. To request a bounded local history search instead, try `/skill:retrospect Review the last five sessions in this project for repeated test runs.`
+
+Both skills are read-only guidance. Use only material authorized for the model. If the client can't isolate relevant evidence safely, provide redacted excerpts instead.
 
 ## Keeping skills portable
 
