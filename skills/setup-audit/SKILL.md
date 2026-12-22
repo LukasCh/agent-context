@@ -11,7 +11,11 @@ Use only the work, locations and evidence explicitly approved for this review an
 
 ## Choose a path
 
-Name the entry point, version or revision, working directory and task. Choose one representative path from request to delivery and say why.
+If the user named a path or task, trace that. Otherwise use the repository's own instructions to find the distinct ways work gets done here. List each in one line: where it starts, where it ends and what sets it apart. How other projects use what this repository ships is a separate audit.
+
+After the list, say which path you'd trace and why, then ask. If there's only one, or nobody can answer, go with your recommendation and say so. If asked for all, trace the shared steps once, then only where each path differs.
+
+For each path you trace, name the entry point, version or revision, working directory and task.
 
 - **Static audit:** Follow the documented path through the actual configuration and loaders. Label predicted behavior and missing inputs. A supported path is not a recorded run.
 - **With approved run evidence:** Match the worker, revision and conditions at the time. Trace decisions, edits, executed checks and human acceptance. Today's files can't establish yesterday's behavior.
@@ -30,4 +34,6 @@ Follow one important reference to its provider. Do two loaders return the same f
 
 Cite a safe file location or observation for each finding. Separate what was configured, available, used, enforced and verified. A missing record means unverified, not failed. If records contradict a claim, say which part they disprove. An approval request isn't consent; a green check doesn't say which tests ran.
 
-Say what to keep. For the most consequential confirmed gap, propose the smallest correction and how to verify it. If evidence is missing or explanations compete, identify the observation needed instead. Preserve safeguards. Before recommending removal, ask what comparable work shows about outcomes, human effort and regressions. If nothing warrants a change, say so and stop.
+List the paths you didn't trace and anything you know only by name.
+
+Say what to keep. For the most consequential confirmed gap, check whether the setup already solves the same problem another way. Then propose the smallest correction and how to verify it. If evidence is missing or explanations compete, identify the observation needed instead. Preserve safeguards. Before recommending removal, ask what comparable work shows about outcomes, human effort and regressions. If nothing warrants a change, say so and stop.
