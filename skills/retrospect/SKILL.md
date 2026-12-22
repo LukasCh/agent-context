@@ -24,8 +24,31 @@ Check claims against the same revision and conditions. Separate supported, contr
 
 **Example:** The brief allowed a “Load more” button. A later request for automatic scrolling changes the requirement. If the agent already claimed automatic scrolling while only a button was implemented, the report was wrong, not necessarily the implementation.
 
+## Find the smallest useful intervention
+
+Follow observed friction. Skip unrelated questions.
+
+- **Discovery:** Was needed information missing, hard to find, stale or overlooked?
+- **Guidance:** Which instructions reached this worker? Did they conflict or apply too broadly?
+- **Verification:** Could the existing check run here? Did it run, and would it have caught this specific mistake?
+- **Execution:** Which searches, retries or handoffs changed a decision or reduced uncertainty? At what cost?
+- **Judgment:** Would a clearer requirement, a mechanical check, expert review or a human decision have helped?
+
+Prefer fixing an existing check or reference over adding another. For recurring mechanical mistakes, consider a check that can fail in the actual workflow. For judgment calls, clarify who decides and when.
+
+Don't turn one incident into a permanent rule. Would the change have helped here? What would it cost on unrelated tasks?
+
 ## Compare efforts and stop
 
 One effort may span sessions. Count distinct opportunities, not repeated messages. Explain selection, exclusions, uncertain links and missing outcomes. Compare similar tasks, including successes and abandoned attempts where available. Report recurrence within the sample as cases out of comparable opportunities. Without a denominator, give examples instead of a rate. Selected failures can't establish how often typical work fails.
 
-Lead with the result and what to keep. For the main friction, give evidence, another plausible explanation and the smallest change worth testing on another task. Check delivery, effort and side effects, not just fewer retries. If evidence is insufficient, name the missing observation. If nothing warrants a change, say so and stop.
+Lead with the result and what to keep. Rank findings by consequence and strength of evidence, not frequency alone.
+
+For each material finding, explain:
+
+- What happened, and what supports that conclusion?
+- What else could explain it?
+- What's the smallest change worth testing, and where does it belong?
+- How would you tell whether it helped on another task?
+
+Compare delivery, effort and unintended consequences, not just whether the original behavior disappeared. If evidence is insufficient, name the missing observation. If nothing warrants a change, say so and stop.
