@@ -1,6 +1,7 @@
 ---
 name: setup-audit
-description: Audit how AI coding clients, extensions, shared tools and repository rules interact. Use to map a layered setup or trace what reaches a worker across a handoff. Not for application architecture, repository readiness alone, workflow redesign, session retrospectives or changing settings.
+description: Audit how AI coding tools, repository rules and guidance files work together, for one way of working or everything. Use only when the user asks for this skill by name.
+disable-model-invocation: true
 ---
 
 # Audit an AI development setup
@@ -11,9 +12,13 @@ Use only the work, locations and evidence explicitly approved for this review an
 
 ## Choose a path
 
-If the user named a path or task, trace that. Otherwise use the repository's own instructions to find the distinct ways work gets done here. List each in one line: where it starts, where it ends and what sets it apart. How other projects use what this repository ships is a separate audit.
+If the user already chose a path, a task or everything, go with that. Otherwise use the repository's own instructions to find the distinct ways work gets done here. List each in one line: where it starts, where it ends and what sets it apart. Make the last option **Everything**: all of these ways of working, plus guidance files none of them uses. How other projects use what this repository ships is a separate audit.
 
-After the list, say which path you'd trace and why, then ask. If there's only one, or nobody can answer, go with your recommendation and say so. If asked for all, trace the shared steps once, then only where each path differs.
+After the list, say which option you'd pick and why, then ask. If nobody can answer, go with your recommendation and say so.
+
+For **Everything**, trace the shared steps once, then only where each path differs. Then list every guidance file and check the ones no path used: they may be outdated, missing a link or meant for people. For each file, propose keep, correct, cut or delete, aiming for less guidance that is all true. Group files with the same verdict. Keep what agents need and can't work out from the code. Correct a needed line rather than deleting it.
+
+If subagents are available, give them the large groups of files, using your own model and keeping files that should agree together. Have each return the files it read in full and its findings with file and line, then recheck any you report. List files nobody opened as unchecked instead of giving them a verdict.
 
 For each path you trace, name the entry point, version or revision, working directory and task.
 
@@ -34,6 +39,6 @@ Follow one important reference to its provider. Do two loaders return the same f
 
 Cite a safe file location or observation for each finding. Separate what was configured, available, used, enforced and verified. A missing record means unverified, not failed. If records contradict a claim, say which part they disprove. An approval request isn't consent; a green check doesn't say which tests ran.
 
-List the paths you didn't trace and anything you know only by name.
+List the paths you didn't trace, instructions you read only in part or not at all, and anything you know only by name. Go by the files you opened, not memory, and limit favorable conclusions to what you read. If you didn't trace all paths, say that unused files weren't checked. After the main findings, give every other confirmed problem one line, grouped by fix, including dead links.
 
-Say what to keep. For the most consequential confirmed gap, check whether the setup already solves the same problem another way. Then propose the smallest correction and how to verify it. If evidence is missing or explanations compete, identify the observation needed instead. Preserve safeguards. Before recommending removal, ask what comparable work shows about outcomes, human effort and regressions. If nothing warrants a change, say so and stop.
+Say what to keep. For the most consequential confirmed gap, check whether the setup already solves the same problem another way. Then propose the smallest correction and how to verify it. If evidence is missing or explanations compete, identify the observation needed instead. Preserve safeguards. Before recommending removal of a control, ask what comparable work shows about outcomes, human effort and regressions. If nothing warrants a change, say so and stop.
