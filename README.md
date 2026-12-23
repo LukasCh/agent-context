@@ -78,7 +78,7 @@ To request it directly, try `/skill:simplify Focus on the new parser branches.` 
 
 ### Audit a setup or review past work
 
-- `/skill:setup-audit` lists the ways work gets done in the repository and asks which to audit. The last option, Everything, also checks guidance files that none of them uses. To skip the question, name your choice: `/skill:setup-audit Everything`. A static audit explains what the configuration predicts, not what ran. In Claude Code and Pi, this skill runs only when you ask for it.
+- `/skill:setup-audit` lists the ways work gets done in the repository and asks which to audit. The last option, Everything, also checks guidance files that none of them uses. The audit includes plugins and shared pipelines the repository loads, and asks before reading any other repository. To skip the question, name your choice: `/skill:setup-audit Everything`. A static audit explains what the configuration predicts, not what ran. In Claude Code and Pi, this skill runs only when you ask for it.
 - `/skill:retrospect Review this session.` This stays in the conversation and the subagents it started. To request a bounded local history search instead, try `/skill:retrospect Review the last five sessions in this project for repeated test runs.`
 
 Both skills are read-only guidance. Use only material authorized for the model. If the client can't isolate relevant evidence safely, provide redacted excerpts instead.

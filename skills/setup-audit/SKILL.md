@@ -14,11 +14,13 @@ Use only the work, locations and evidence explicitly approved for this review an
 
 If the user already chose a path, a task or everything, go with that. Otherwise use the repository's own instructions to find the distinct ways work gets done here. List each in one line: where it starts, where it ends and what sets it apart. Make the last option **Everything**: all of these ways of working, plus guidance files none of them uses. How other projects use what this repository ships is a separate audit.
 
+Approval for a repository covers the plugins, extensions and shared pipelines it loads. Before listing or tracing paths, check what they add and include the ways of working that fit this repository, even if it never mentions them. Read only the parts those use. Label anything you found only in a version other than the one loaded. Ask before reading any other repository, and only if a path depends on it.
+
 After the list, say which option you'd pick and why, then ask. If nobody can answer, go with your recommendation and say so.
 
-For **Everything**, trace the shared steps once, then only where each path differs. Then list every guidance file and check the ones no path used: they may be outdated, missing a link or meant for people. For each file, propose keep, correct, cut or delete, aiming for less guidance that is all true. Group files with the same verdict. Keep what agents need and can't work out from the code. Correct a needed line rather than deleting it.
+For **Everything**, trace the shared steps once, then only where each path differs. Then list every guidance file in this repository and check the ones no path used: they may be outdated, missing a link or meant for people. For each file, propose keep, correct, cut or delete, aiming for less guidance that is all true. Check what it says about the code against the code. Group files with the same verdict. Keep what agents need and can't work out from the code. Correct a needed line rather than deleting it.
 
-If subagents are available, give them the large groups of files, using your own model and keeping files that should agree together. Have each return the files it read in full and its findings with file and line, then recheck any you report. List files nobody opened as unchecked instead of giving them a verdict.
+If subagents are available, give them the large groups of files and access to the code those files describe, keeping files that should agree together. Set your own model explicitly. Have each return the files it read in full and its findings with file and line, then recheck any you report.
 
 For each path you trace, name the entry point, version or revision, working directory and task.
 
@@ -39,6 +41,6 @@ Follow one important reference to its provider. Do two loaders return the same f
 
 Cite a safe file location or observation for each finding. Separate what was configured, available, used, enforced and verified. A missing record means unverified, not failed. If records contradict a claim, say which part they disprove. An approval request isn't consent; a green check doesn't say which tests ran.
 
-List the paths you didn't trace, instructions you read only in part or not at all, and anything you know only by name. Go by the files you opened, not memory, and limit favorable conclusions to what you read. If you didn't trace all paths, say that unused files weren't checked. After the main findings, give every other confirmed problem one line, grouped by fix, including dead links.
+List the paths you didn't trace, instructions you read only in part or not at all, and anything you know only by name, instead of giving them a verdict. Go by the files you opened, not memory, and limit favorable conclusions to what you read. If you didn't trace all paths, say that unused files weren't checked. After the main findings, give every other confirmed problem one line, grouped by fix, including dead links.
 
 Say what to keep. For the most consequential confirmed gap, check whether the setup already solves the same problem another way. Then propose the smallest correction and how to verify it. If evidence is missing or explanations compete, identify the observation needed instead. Preserve safeguards. Before recommending removal of a control, ask what comparable work shows about outcomes, human effort and regressions. If nothing warrants a change, say so and stop.
