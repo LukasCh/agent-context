@@ -1,6 +1,6 @@
 # agent-context
 
-Seven [Agent Skills](https://agentskills.io/specification) for setting up coding agents, auditing how tools interact, choosing a workflow, resuming long sessions, simplifying changes, evaluating AI code reviews and learning from past work. Use them with Claude Code, Codex, Pi or another client that supports the Agent Skills format.
+Seven [Agent Skills](https://agentskills.io/specification) for setting up coding agents, auditing how tools interact, choosing a workflow, designing context policies, simplifying changes, evaluating AI code reviews and learning from past work. Use them with Claude Code, Codex, Pi or another client that supports the Agent Skills format.
 
 Each skill is a self-contained Markdown playbook with practical checks and examples. Some include references to supporting research. No plugin, executable extension or runtime dependency is required.
 
@@ -11,7 +11,7 @@ Each skill is a self-contained Markdown playbook with practical checks and examp
 | What does an agent need to work in this repository? | [Repository setup](skills/agentic-development-setup-playbook/SKILL.md) |
 | How do my AI tools, extensions and repository rules work together? | [Setup audit](skills/setup-audit/SKILL.md) |
 | Should I change the workflow, delegate a task, or try a different model? | [Workflow design](skills/agent-workflow-playbook/SKILL.md) |
-| How can I resume a long session without losing important decisions? | [Context management](skills/agent-context-management/SKILL.md) |
+| How should our agent preserve decisions across compaction without repeating completed work? | [Agent context management playbook](skills/agent-context-management-playbook/SKILL.md) |
 | Can I make this working change easier to follow before review? | [Simplify](skills/simplify/SKILL.md) |
 | How do I know whether an AI reviewer catches real defects? | [Code review](skills/ai-code-review-playbook/SKILL.md) |
 | What worked, what caused rework, and what should we try next time? | [Retrospective](skills/retrospect/SKILL.md) |
@@ -69,6 +69,10 @@ A client can select a skill from its description. To ask for one explicitly, ent
 | Pi | `/skill:ai-code-review-playbook Could a weaker test have hidden the failure?` |
 
 The [repair guide](skills/ai-code-review-playbook/references/repair.md) explains how to check whether the reviewer still examined the affected code and whether the original failure can be reproduced. Skills provide guidance; they don't grant permissions or enforce checks.
+
+### Agent context management playbook
+
+Try `/skill:agent-context-management-playbook How should our agent handle a tool result that arrives during compaction?` in Pi. The [playbook](skills/agent-context-management-playbook/SKILL.md) helps design and test a policy. It isn't for routine requests to compact, write a handoff or resume work.
 
 ### Simplify a working diff
 
