@@ -31,6 +31,8 @@ For each path you trace, name the entry point, version or revision, working dire
 
 Show who owns each handoff: client and model → extensions and shared resources → workspace and worker → permissions and human decisions → checks and delivery.
 
+For important mechanical rules in applicable instructions and skills, check what already catches violations on this path. Check scope, exceptions and whether a violation blocks delivery. Suggest a new check only for a recurring mistake or a costly risk. Prefer existing tools such as linters. Keep useful reasons, exceptions and judgment calls in guidance. A check alone isn't a reason to cut an instruction.
+
 For layered setups, compare the entry point with one boundary where behavior could change, such as a worker in another checkout. Which version, settings, trust, overrides and filters apply on each side? Does a change require rediscovery or a restart? Mark unrelated branches out of scope.
 
 Follow one important reference to its provider. Do two loaders return the same file, different files with the same name, or different capabilities? Check precedence, deduplication and fallback before claiming a conflict. Read the selected instructions: do they actually supply what the caller expects?
