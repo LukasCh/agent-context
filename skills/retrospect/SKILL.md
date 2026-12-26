@@ -1,6 +1,6 @@
 ---
 name: retrospect
-description: Review a coding effort in this conversation, find it in authorized local session history, or compare selected efforts for recurring patterns. Use for a requested retrospective, not live recovery, performance ratings or a setup audit.
+description: Review a coding effort in this conversation, find it in authorized local session history, or compare selected efforts for recurring patterns. Use for a requested retrospective or to support an explicitly authorized session comparison within a setup audit. Not for live recovery, performance ratings or standalone setup audits.
 ---
 
 # Learn from past coding work
