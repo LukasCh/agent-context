@@ -1,6 +1,6 @@
 # Define the result before the process
 
-For a small reversible fix, reproduce the reported failure and identify the expected behavior. If plausible interpretations lead to different observable results, clarify the difference with the owner before writing acceptance tests. Check the agreed behavior in the implementation. For costly changes, settle the interface, state ownership, failure behavior and migration order before dividing the work. Check a ticket's proposed fix against the code; a correct symptom can have a wrong diagnosis.
+For a small reversible fix, reproduce the reported failure and identify the expected behavior. If the requirements leave more than one plausible outcome, ask the owner which behavior they expect rather than guessing. For costly changes, settle the interface, state ownership, failure behavior and migration order before dividing the work. Check a ticket's proposed fix against the code; a correct symptom can have a wrong diagnosis.
 
 ## A compact brief
 

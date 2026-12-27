@@ -11,7 +11,7 @@ Pick a maturity **and** a layout. A mature monorepo needs both rows.
 
 ## Feedback a person can reproduce
 
-Check the supported tool versions, lockfile, environment-variable names without values, required services, fixture ownership and generated artifacts. A successful run on one developer's long-lived checkout is not proof of clean setup. Look for evidence that a fresh shell in the same environment can run the intended check or use the required service. Installation alone leaves usability unverified. If setup is not authorized, inspect configuration and label runtime behavior unverified.
+Check the supported tool versions, lockfile, environment-variable names without values, required services, fixture ownership and generated artifacts. A successful run on one developer's long-lived checkout is not proof of clean setup. If setup is not authorized, inspect configuration and label runtime behavior unverified.
 
 Offer one reliable verification entry point plus a fast focused path. Document the required directory and prerequisites. Record the actual test names or counts, skips, retries, status and first actionable failure. When tests are expected, an empty selection must not masquerade as success. Compare with CI's versions, fixtures, flags and strictness. Inspect whether that job is required at merge; do not infer enforcement from the existence of YAML.
 
