@@ -22,4 +22,4 @@ For a storage or retrieval claim, trace a specific input through sending, host r
 
 Compare unnecessary summaries, overflows, redundant calls, wrong edits, elapsed time, unused summaries, cache reads and writes, tokens and cost per solved task. Report denominators, distinguish repeated runs from independent tasks and keep different benchmarks separate.
 
-For example, reject a faster policy if it repeats an already completed write. Check that the same policy leaves a short action alone, handles an oversized tool result and preserves a late correction. A lower token count alone is not a successful continuation.
+For example, reject a faster policy if it repeats an already completed write. Test a write that times out and completes after an empty first read. Check that the agent treats that read as inconclusive rather than repeating the write. Check that the same policy leaves a short action alone, handles an oversized tool result and preserves a late correction. A lower token count alone is not a successful continuation.
